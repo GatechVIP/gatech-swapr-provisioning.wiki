@@ -1,7 +1,7 @@
 [Home]
 
 ### Basics
-[Provisioning a development environment]
+[[Provisioning a development environment]]
 
 ### Help
-[Troubleshooting]
+[[Troubleshooting]]
