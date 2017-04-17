@@ -1,7 +1,9 @@
 ## SWAPR provisioning wiki
 **Current Maintainer:** Brad Reardon
 
-<<bradreardon@gatech.edu>>
+<bradreardon@gatech.edu>
+
+---
 
 [[Home]]
 
