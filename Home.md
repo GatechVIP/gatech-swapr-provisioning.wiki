@@ -15,12 +15,14 @@ The SWAPR provisioning repository is a series of Ansible playbooks that can prov
 
 ## Usage
 
-### Repository usage notice
+### Repository usage notice & onboarding
 <a name="Repository-usage-notice"></a>
 
 In order to use the majority of playbooks in this repository, you'll first have to have an SSH key generated for use in connecting to both development VMs and hosts in other environments like production.
 
-For your convenience, we have a Google form that walks you through the onboarding process and in providing any information we may need to get you set up with provisioning. Please complete that form first and wait for a confirmation before attempting any of the below
+For your convenience, we have an [onboarding form] that assists in providing us with any information we may need to get you set up with provisioning. Please complete that form first and wait for a confirmation before attempting any of the below steps, as you won't have permission to connect to the development enviornment past provisioning the virtual machine.
+
+[onboarding form]: <https://goo.gl/forms/ZELhxs1HBR65Vi9h2>
 
 ### Components of the environment
 
