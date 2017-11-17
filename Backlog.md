@@ -4,7 +4,6 @@
 - Make sure that that `config.json` located in `config/backend-config.json` is correct and can be used for all build configurations, or update environmental compose files to use separate versions of this file.
 - Add appropriate environmental variables based on build configurations.
 - Set secret key in backend config.json based on environment.
-### Environment: Development
 
 ### Environment: Development
 - Test and make sure that links between development code on the host work and can be used without trouble
