@@ -13,5 +13,10 @@ Brad Reardon
 ### Guides
 [[Quickstart guide]]
 
-### References and Technical Notes
+### Technical Notes
 [[Our Docker stack]]
+
+### References
+
+### Contributing
+[[Backlog]]
