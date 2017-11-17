@@ -1,5 +1,8 @@
-## SWAPR provisioning wiki
-**Current Maintainer:** Brad Reardon
+## SWAPR Provisioning
+
+### Current Maintainer
+
+Brad Reardon
 
 <bradreardon@gatech.edu>
 
@@ -7,8 +10,8 @@
 
 [[Home]]
 
-### Basics
-[[Provisioning a development environment]]
+### Guides
+[[Quickstart guide]]
 
-### Help
-[[Troubleshooting]]
+### References and Technical Notes
+[[Our Docker stack]]
