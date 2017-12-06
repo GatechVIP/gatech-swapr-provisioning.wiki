@@ -11,14 +11,19 @@ Brad Reardon
 [[Home]]
 
 ### Guides
+
 [[Quickstart guide]]
 
 [[Interacting with the stack]]
 
 ### Technical Notes
+
 [[Our Docker stack]]
 
 ### References
 
+[[Schema style guide]]
+
 ### Contributing
+
 [[Backlog]]
