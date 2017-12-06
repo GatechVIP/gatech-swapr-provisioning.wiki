@@ -11,6 +11,7 @@ This section deals with schema naming on the database side.
 Tables are named in snake case, meaning that the name of each table should be lowercase with underscores separating any words in the model name. Table names should be singular, not plural.
 
 **Acceptable:** `user, course, assignment_info`
+
 **Unacceptable:** `Users, courses, AssignmentInfo`
 
 ## Columns
@@ -18,6 +19,7 @@ Tables are named in snake case, meaning that the name of each table should be lo
 Columns are names similarly to tables (in snake case).
 
 **Acceptable:** `id, name, open_date`
+
 **Unacceptable:** `ID, Name, openDate`
 
 ## Relations
@@ -35,6 +37,7 @@ This section deals with style rules that are applied to backend code, like model
 Models are named in camel case, starting with an uppercase letter. Model names are always singular.
 
 **Acceptable:** `User, Course, AssignementInfo`
+
 **Unacceptable:** `users, Courses, assignment_info`
 
 ## Model fields (attributes)
@@ -42,6 +45,7 @@ Models are named in camel case, starting with an uppercase letter. Model names a
 Model fields are named in snake case. In most (all) cases, the model field name should be the same in the database schema as it is on the model.
 
 **Acceptable:** `id, name, open_date`
+
 **Unacceptable:** `ID, Name, openDate`
 
 # Backend model design information
