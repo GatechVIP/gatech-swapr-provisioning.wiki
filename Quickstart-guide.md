@@ -63,7 +63,7 @@ just make sure to run `git submodule update` in the provisioning repo.
 
 Now, you have a local copy of our stack that should be running! Check out these other pages for further steps:
 
-- [[Interacting with our stack]]
+- [[Interacting with the stack]]
 
 ## Troubleshooting
 
