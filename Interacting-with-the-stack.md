@@ -36,29 +36,31 @@ Shows and follows the logs interactively for all running containers in the stack
 
 Stops any containers in the stack that are running in the background
 
-# General commands
+# Running commands
 
-In order to run a command in a Docker container
+In order to run a command in a container, Docker gives us two options:
 
-```bash
-# Start the stack in the foreground
-docker-compose up --build
+- `docker-compose exec <service> <command>` executes a command in an already-running container on the stack, which is named <service>. This requires the stack to be running. Useful for operations that depend on the state of the running container. In most cases, this is the safer option to use.
+- `docker-compose run <service> <command>` executes a command in a one-off container. This means that if the service is `backend`, a new `backend` container will be built and run just to run the command. Afterwards, the container is destroyed.
 
-# Start the stack as a daemon
-docker-compose up -d --build
+In most cases, you'll want to use `docker-compose exec` to run your commands to ensure that they are running on the active containers for the stack.
 
-# Stop the stack (when in daemon mode)
-docker-compose down
+## Running a shell
 
-# Follow logs for stack running in daemon mode
-docker-compose logs -f
+**Command:** `docker-compose exec <service> bash`
 
-# Spawn a shell in the currently-running backend container
-docker-compose exec backend bash
+In some cases, you may want to run a shell in a container so that you don't have to type `docker-compose exec/run` before each command. This command runs a shell in the specified service.
 
-# Run database migrations on the backend
-docker-compose run backend sequelize db:migrate
+# Database operations
 
-# Open a shell to Postgres
-docker-compose exec db psql -U swapr -d swapr_dev
-```
+## Running a database shell
+
+**Command:** `docker-compose exec db psql -U swapr -d swapr_dev`
+
+Opens a shell to the PostgreSQL server in the `db` container. Useful for running custom SQL on the database.
+
+## Running database migrations
+
+**Command:** `docker-compose run backend sequelize db:migrate`
+
+Runs migrations on the database, ensuring that the schema is up to date with the latest version. If you encounter any database errors that are unexpected, it may be wise to run this command before troubleshooting to make sure that the error wasn't caused by a mismatch between the schema and models.
