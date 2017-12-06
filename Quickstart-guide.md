@@ -59,8 +59,12 @@ just make sure to run `git submodule update` in the provisioning repo.
 
 [Docker]: <https://store.docker.com/search?type=edition&offering=community>
 
-## Interacting with containers
+## Next steps
 
-If you need to run commands on the backend container, you can run `docker-compose exec backend bash` in a separate terminal to start a shell. This is useful for running `sequelize` commands for database migrations.
+Now, you have a local copy of our stack that should be running! Check out these other pages for further steps:
 
-Alternatively, instead of starting a shell, you can run one-off commands in the already-running container. For example, to migrate the database to the latest state, run `docker-compose exec backend sequelize db:migrate` from your host machine.
+- [[Interacting with our stack]]
+
+## Troubleshooting
+
+- Sometimes, our stack fails to start on the first run due to the database being initialized. If you encounter this issue, try stopping and starting the stack again.
