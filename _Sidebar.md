@@ -12,6 +12,7 @@ Brad Reardon
 
 ### Guides
 [[Quickstart guide]]
+[[Interacting with the stack]]
 
 ### Technical Notes
 [[Our Docker stack]]
