@@ -19,7 +19,7 @@ Then, to add it to your operating system's trust store so you don't get SSL warn
 
 
 [Modify your hosts file]: <https://support.rackspace.com/how-to/modify-your-hosts-file/>
-[Download certificate]: <https://raw.githubusercontent.com/GatechVIP/gatech-swapr-provisioning/master/config/ssl/ssl.dev.cert>
+[Download certificate]: <https://raw.githubusercontent.com/GatechVIP/gatech-swapr-provisioning/master/config/www/ssl/ssl.dev.cert>
 [Windows]: <https://community.spiceworks.com/how_to/1839-installing-self-signed-ca-certificate-in-windows>
 [macOS]: <https://tosbourn.com/getting-os-x-to-trust-self-signed-ssl-certificates/>
 
