@@ -52,7 +52,8 @@ Access the development server via your browser to make sure it is working. Some 
 - Accessible from your host machine at https://swapr-dev.vip.gatech.edu:8443/
 - API root is https://swapr-dev.vip.gatech.edu:8443/api/
 - Login route is proxied to the backend at https://swapr-dev.vip.gatech.edu:8443/login/
-- We need to use a .gatech.edu local dev domain or we can't test CAS login
+- We need to use a .gatech.edu local dev domain or we can't test CAS login. We work around this by using the faked domain name of `swapr-dev.vip.gatech.edu`.
+- The backend will automatically reload itself when changes to the code are made.
 
 From here, just make sure to use the copies of the client and server code that are found as submodules of this repo. Whenever there is an update to one of the submodules,
 just make sure to run `git submodule update` in the provisioning repo.
