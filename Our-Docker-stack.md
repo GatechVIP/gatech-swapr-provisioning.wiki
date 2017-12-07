@@ -26,6 +26,14 @@ Based on the `nginx` container. Serves our static files, and also proxies releva
 
 This container is built from the `gatech-swapr-server-node` submodule. It is based on a `node` image from Docker for Node 8. This functions as an internal container, as it only communicates with the `db` and `www` containers through private networking.
 
+### test
+
+Defined in `docker-compose.test.yaml`. Built similarly to the backend service, with a few key differences:
+
+- Does not persist the state of the database
+- Uses a separate database for testing
+- Meant to be run with `docker-compose run` as a one-off container
+
 ## Future ideas for containers
 
 ### client-watch
