@@ -7,9 +7,9 @@ This repository contains the Docker Compose and Stack files for SWAPR that are n
 
 ### Notable files
 - `docker-compose.yaml`: The base service configuration for our whole stack. Defines three services: db, backend, www. Service configuration in this file, when possible, should only be for configuration values that do not differ from environment to environment.
-- `docker-compose.override.yaml`: Development overrides for the base Docker Compose file.
+- `docker-compose.override.yaml`: Development overrides for the base Docker Compose file. Automatically imported by Docker when running locally.
+- `docker-compose.test.yaml`: Defines the Docker environment for running our test suite with a fresh start every time.
 - `docker-compose.production.yaml`: To be created. Production overrides for the base Docker Compose file.
-- `docker-compose.test.yaml`: To be created. Docker environment for running our test suite with a fresh start every time.
 
 ## Getting started
 

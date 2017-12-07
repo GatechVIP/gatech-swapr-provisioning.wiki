@@ -60,6 +60,10 @@ just make sure to run `git submodule update` in the provisioning repo.
 
 [Docker]: <https://store.docker.com/search?type=edition&offering=community>
 
+## Running the test suite
+
+A good first step is running the test suite to make sure that the results match up with other team members. You can do so by running `docker-compose -f docker-compose.test.yaml run test`.
+
 ## Next steps
 
 Now, you have a local copy of our stack that should be running! Check out these other pages for further steps:

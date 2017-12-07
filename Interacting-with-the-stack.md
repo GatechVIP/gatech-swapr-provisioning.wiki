@@ -64,3 +64,11 @@ Opens a shell to the PostgreSQL server in the `db` container. Useful for running
 **Command:** `docker-compose run backend sequelize db:migrate`
 
 Runs migrations on the database, ensuring that the schema is up to date with the latest version. If you encounter any database errors that are unexpected, it may be wise to run this command before troubleshooting to make sure that the error wasn't caused by a mismatch between the schema and models.
+
+# Test suite
+
+## Running the test suite
+
+**Command:** `docker-compose -f docker-compose.test.yaml run test`
+
+Runs the test suite in a one-off container, making sure the database is in a clean state.
