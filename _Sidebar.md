@@ -16,6 +16,8 @@ Brad Reardon
 
 [[Interacting with the stack]]
 
+[[Docker in production]]
+
 ### Technical Notes
 
 [[Our Docker stack]]
