@@ -41,11 +41,11 @@ The `--recursive` flag on our clone command automatically pulls the two git subm
 - Git submodules in the provisioning repo (this one) are pinned to a particular commit hash for each submodule. This means that after committing and pushing changes in a submodule, you need to `git add <name of submodule directory>` and commit that change to the provisioning repo for the provisioning repo to have the correct references to the latest version of that part of the codebase.
 - All git submodules can be automatically updated to their newest versions by running `git submodule update --remote`.
 
-When `docker-compose up --build` executes, it will build the server container and update it to the latest version, as well as run the PostgreSQL container and the nginx container. All of the output will stay in the same console.
+When `docker-compose up --build` executes, it will build the server container and update it to the latest version, as well as run the PostgreSQL container and the nginx container. The client source watcher container will also start. All of the output will stay in the same console.
 
 Alternatively, you can run the environment as a daemon in the background, if you don't need to view the logs, using `docker-compose up -d --build`. To stop the environment, run `docker-compose down`.
 
-After starting the evnironment on your host machine, port 8443 on your host should point to the nginx service which should be serving the most recent build (in the `dist` directory) of the client code.
+After starting the evnironment on your host machine, port 8443 on your host should point to the nginx service which should be serving the most recent build of the client code from the `client-watch` container. Live-reloading should also work, so when you change any code, your web browser will refresh to update. However, make sure to restart the stack whenever any node dependencies are added to `package.json`.
 
 Access the development server via your browser to make sure it is working. Some details about the development server:
 
@@ -54,6 +54,7 @@ Access the development server via your browser to make sure it is working. Some 
 - Login route is proxied to the backend at https://swapr-dev.vip.gatech.edu:8443/login/
 - We need to use a .gatech.edu local dev domain or we can't test CAS login. We work around this by using the faked domain name of `swapr-dev.vip.gatech.edu`.
 - The backend will automatically reload itself when changes to the code are made.
+- The frontend will refresh your web browser when changes are made.
 
 From here, just make sure to use the copies of the client and server code that are found as submodules of this repo. Whenever there is an update to one of the submodules,
 just make sure to run `git submodule update` in the provisioning repo.
