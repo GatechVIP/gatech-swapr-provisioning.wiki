@@ -76,7 +76,7 @@ python -m swaprcli production deploy
 Make sure that any database migrations are run immediately after deploying. To do so:
 
 ```bash 
-docker exec -ti swapr_backend.1.$(docker service ps -f 'name=swapr_backend.1' swapr_backend -q --no-trunc | head -n1) sequelize db:migrate
+python -m swaprcli production migrate
 ```
 
 ## Step 5: Sanity check
