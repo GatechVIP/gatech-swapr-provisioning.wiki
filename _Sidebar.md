@@ -18,6 +18,8 @@ Brad Reardon
 
 [[Docker in production]]
 
+[[Building images]]
+
 ### Technical Notes
 
 [[Our Docker stack]]

@@ -24,6 +24,8 @@ This service is built from the `gatech-swapr-client` submodule's `Dockerfile`. I
 
 Based on the `nginx` service. Serves our static files in production, but proxies to the client-watch container in development. Also proxies relevant requests to the backend. Communicates with `backend` and `client-watch` via private networking.
 
+In production, this container is build with multi-step builds, so that the static files are automatically built in a node.js container and provided to a standard nginx container.
+
 **Development**
 - **HTTPS port:** 8443
 - **Served at:** swapr-dev.vip.gatech.edu
@@ -39,9 +41,3 @@ Defined in `docker-compose.test.yaml`. Built similarly to the backend service fr
 - Does not persist the state of the database
 - Uses a separate database for testing
 - Meant to be run with `docker-compose run` as a one-off container
-
-## Future ideas for services
-
-### client-build
-
-A service used to build the client with production settings prior to a deploy. Would be run before the `www` container is run, and would put the files into a volume that the `www` container has access to.
